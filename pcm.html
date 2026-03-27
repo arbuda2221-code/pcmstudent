@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Science Study Hub</title>
+  <link rel="stylesheet" href="PCM.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="loginPage" class="container">
+  <h2>Student Login</h2>
+  <input type="text" id="username" placeholder="Enter Username"><br>
+  <input type="password" id="password" placeholder="Enter Password"><br>
+  <button onclick="login()">Login</button>
+</div>
+
+<!-- DASHBOARD -->
+<div id="dashboard" class="container hidden">
+  <h2>Welcome Student 👋</h2>
+
+  <div class="subjects">
+    <button onclick="showSubject('maths')">Maths</button>
+    <button onclick="showSubject('bio')">Biology</button>
+    <button onclick="showSubject('phy')">Physics</button>
+    <button onclick="showSubject('chemistry')">Chemistry</button>
+  </div>
+
+  <div id="content"></div>
+</div>
+
+<script src="PCM.js"></script>
+</body>
+</html>
